@@ -27,7 +27,7 @@ public class GetInTouchController {
     public List<Students> getStudents(){
 
         Students s1 = new Students("Aditya",29);
-        Students s2 = new Students("Sourav",30);
+        Students s2 = new Students("Sourav",28);
         return new ArrayList<>(List.of(s1, s2));
     }
 }

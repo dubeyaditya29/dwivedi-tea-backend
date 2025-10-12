@@ -18,12 +18,12 @@ public class GetInTouchController {
     @Autowired
     private GetInTouchService getInTouchService;
 
-    @PostMapping("/contact")
+    @PostMapping("contact")
     public void contactForm(@Valid @RequestBody ContactRequest contactRequest){
 
     }
 
-    @GetMapping("/stds")
+    @GetMapping("stds")
     public List<Students> getStudents(){
 
         Students s1 = new Students("Aditya",29);
